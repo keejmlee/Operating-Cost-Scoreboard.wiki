@@ -1,1 +1,1 @@
-Welcome to the Operating-Cost-Scoreboard wiki!
+Welcome to the Operating-Cost wiki!
